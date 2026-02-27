@@ -1,0 +1,32 @@
+<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="21.078050000000005">
+<testsuite name="checkout.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.633" errors="0">
+<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="6.253">
+</testcase>
+<testcase name="Swag Labs purchase flow › add two items, remove one, then checkout" classname="checkout.spec.ts" time="6.38">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.858" errors="0">
+<testcase name="Swag Labs login › successful login" classname="login.spec.ts" time="5.858">
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="firefox" tests="2" failures="0" skipped="0" time="9.462" errors="0">
+<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="5.654">
+</testcase>
+<testcase name="Swag Labs purchase flow › add two items, remove one, then checkout" classname="checkout.spec.ts" time="3.808">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="firefox" tests="1" failures="0" skipped="0" time="4.956" errors="0">
+<testcase name="Swag Labs login › successful login" classname="login.spec.ts" time="4.956">
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="webkit" tests="2" failures="0" skipped="0" time="11.235" errors="0">
+<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="5.689">
+</testcase>
+<testcase name="Swag Labs purchase flow › add two items, remove one, then checkout" classname="checkout.spec.ts" time="5.546">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.635" errors="0">
+<testcase name="Swag Labs login › successful login" classname="login.spec.ts" time="1.635">
+</testcase>
+</testsuite>
+</testsuites>

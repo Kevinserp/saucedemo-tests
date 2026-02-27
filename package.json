@@ -1,0 +1,12 @@
+{
+  "name": "swag-labs-playwright",
+  "version": "1.0.0",
+  "description": "Playwright test framework for Swag Labs using TypeScript and POM",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ci": "CI=1 npx playwright test --reporter=list,html,junit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
