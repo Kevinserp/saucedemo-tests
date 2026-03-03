@@ -1,32 +1,74 @@
-<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="21.078050000000005">
-<testsuite name="checkout.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.633" errors="0">
-<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="6.253">
+<testsuites id="" name="" tests="30" failures="0" skipped="0" errors="0" time="28.197991000000002">
+<testsuite name="checkout.spec.ts" timestamp="2026-03-02T16:33:56.719Z" hostname="chromium" tests="5" failures="0" skipped="0" time="14.475" errors="0">
+<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="2.177">
 </testcase>
-<testcase name="Swag Labs purchase flow › add two items, remove one, then checkout" classname="checkout.spec.ts" time="6.38">
+<testcase name="Swag Labs purchase flow › añadir 2 items, quitar uno, clickear checkout" classname="checkout.spec.ts" time="1.954">
 </testcase>
-</testsuite>
-<testsuite name="login.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.858" errors="0">
-<testcase name="Swag Labs login › successful login" classname="login.spec.ts" time="5.858">
+<testcase name="Swag Labs purchase flow › abrir menu y checkout con info vacia muestra error" classname="checkout.spec.ts" time="3.577">
 </testcase>
-</testsuite>
-<testsuite name="checkout.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="firefox" tests="2" failures="0" skipped="0" time="9.462" errors="0">
-<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="5.654">
+<testcase name="Swag Labs purchase flow › Flujo: Menú -&gt; Agregar Productos -&gt; Error en Checkout vacío" classname="checkout.spec.ts" time="3.713">
 </testcase>
-<testcase name="Swag Labs purchase flow › add two items, remove one, then checkout" classname="checkout.spec.ts" time="3.808">
+<testcase name="Swag Labs purchase flow › Bug Report: Reset App State debe resetear botones de productos" classname="checkout.spec.ts" time="3.054">
 </testcase>
 </testsuite>
-<testsuite name="login.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="firefox" tests="1" failures="0" skipped="0" time="4.956" errors="0">
-<testcase name="Swag Labs login › successful login" classname="login.spec.ts" time="4.956">
+<testsuite name="login.spec.ts" timestamp="2026-03-02T16:33:56.719Z" hostname="chromium" tests="5" failures="0" skipped="0" time="5.234" errors="0">
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Login con campos vacíos" classname="login.spec.ts" time="0.99">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Solo contraseña (usuario vacío)" classname="login.spec.ts" time="1.012">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Solo usuario (contraseña vacía)" classname="login.spec.ts" time="1.046">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Credenciales incorrectas" classname="login.spec.ts" time="1.022">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Successful login (Sanity Check)" classname="login.spec.ts" time="1.164">
 </testcase>
 </testsuite>
-<testsuite name="checkout.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="webkit" tests="2" failures="0" skipped="0" time="11.235" errors="0">
-<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="5.689">
+<testsuite name="checkout.spec.ts" timestamp="2026-03-02T16:33:56.719Z" hostname="firefox" tests="5" failures="0" skipped="0" time="25.438" errors="0">
+<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="3.906">
 </testcase>
-<testcase name="Swag Labs purchase flow › add two items, remove one, then checkout" classname="checkout.spec.ts" time="5.546">
+<testcase name="Swag Labs purchase flow › añadir 2 items, quitar uno, clickear checkout" classname="checkout.spec.ts" time="4.522">
+</testcase>
+<testcase name="Swag Labs purchase flow › abrir menu y checkout con info vacia muestra error" classname="checkout.spec.ts" time="6.676">
+</testcase>
+<testcase name="Swag Labs purchase flow › Flujo: Menú -&gt; Agregar Productos -&gt; Error en Checkout vacío" classname="checkout.spec.ts" time="6.22">
+</testcase>
+<testcase name="Swag Labs purchase flow › Bug Report: Reset App State debe resetear botones de productos" classname="checkout.spec.ts" time="4.114">
 </testcase>
 </testsuite>
-<testsuite name="login.spec.ts" timestamp="2026-02-27T16:12:56.745Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.635" errors="0">
-<testcase name="Swag Labs login › successful login" classname="login.spec.ts" time="1.635">
+<testsuite name="login.spec.ts" timestamp="2026-03-02T16:33:56.719Z" hostname="firefox" tests="5" failures="0" skipped="0" time="7.769" errors="0">
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Login con campos vacíos" classname="login.spec.ts" time="1.531">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Solo contraseña (usuario vacío)" classname="login.spec.ts" time="1.848">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Solo usuario (contraseña vacía)" classname="login.spec.ts" time="1.4">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Credenciales incorrectas" classname="login.spec.ts" time="1.428">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Successful login (Sanity Check)" classname="login.spec.ts" time="1.562">
+</testcase>
+</testsuite>
+<testsuite name="checkout.spec.ts" timestamp="2026-03-02T16:33:56.719Z" hostname="webkit" tests="5" failures="0" skipped="0" time="18.974" errors="0">
+<testcase name="Swag Labs purchase flow › add two items to cart and complete checkout" classname="checkout.spec.ts" time="3.058">
+</testcase>
+<testcase name="Swag Labs purchase flow › añadir 2 items, quitar uno, clickear checkout" classname="checkout.spec.ts" time="3.368">
+</testcase>
+<testcase name="Swag Labs purchase flow › abrir menu y checkout con info vacia muestra error" classname="checkout.spec.ts" time="4.657">
+</testcase>
+<testcase name="Swag Labs purchase flow › Flujo: Menú -&gt; Agregar Productos -&gt; Error en Checkout vacío" classname="checkout.spec.ts" time="4.268">
+</testcase>
+<testcase name="Swag Labs purchase flow › Bug Report: Reset App State debe resetear botones de productos" classname="checkout.spec.ts" time="3.623">
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2026-03-02T16:33:56.719Z" hostname="webkit" tests="5" failures="0" skipped="0" time="6.525" errors="0">
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Login con campos vacíos" classname="login.spec.ts" time="1.318">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Solo contraseña (usuario vacío)" classname="login.spec.ts" time="1.269">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Solo usuario (contraseña vacía)" classname="login.spec.ts" time="1.295">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Error: Credenciales incorrectas" classname="login.spec.ts" time="1.241">
+</testcase>
+<testcase name="Swag Labs - Login Negative Scenarios › Successful login (Sanity Check)" classname="login.spec.ts" time="1.402">
 </testcase>
 </testsuite>
 </testsuites>
